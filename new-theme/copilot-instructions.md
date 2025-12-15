@@ -1,0 +1,1 @@
+/Users/yamazakieuro/Desktop/Github/practice/new-theme/AGENTS.md
